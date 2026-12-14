@@ -12,7 +12,7 @@ sensitivity, mitigation leverage).
 
 | File | Description |
 |---|---|
-| `attack_graph.json` | 35 nodes (4 layers: initial state, vulnerability, compromise, impact) + 53 directed enablement edges + parameters + ATT&CK mappings |
+| `attack_graph.json` | 35 nodes (4 layers: initial state, vulnerability, compromise, impact) + 53 directed enablement edges + parameters + technique mappings (FiGHT v3.1.0 primary, Enterprise ATT&CK v20 secondary) |
 | `edge_list.csv` | The 53 edges as (source, target, logic, label) rows |
 | `probability_matrix.csv` | Prior for every node with its source (Eq. 3 from OWASP Likelihood, or uninformative 0.5) + Noisy-OR parameters |
 | `cnf_cpt.csv` | Full 64-entry conditional probability table of C-NF (six parents) |

@@ -49,7 +49,10 @@
    "owasp_likelihood": 6.9,
    "component": "Auth",
    "mode": "NSA",
-   "attack_mapping": "T1562.001",
+   "fight_mapping": [
+    "FGT1562.501"
+   ],
+   "attack_mapping": "T1689",
    "prior": 0.8769230769230769,
    "parents": [
     "IS-NSA"
@@ -63,6 +66,10 @@
    "owasp_likelihood": 7.2,
    "component": "Auth",
    "mode": "NSA",
+   "fight_mapping": [
+    "FGT5019.004",
+    "FGT1583.501"
+   ],
    "attack_mapping": "T1589*",
    "prior": 0.99,
    "parents": [
@@ -78,6 +85,9 @@
    "owasp_likelihood": 5.2,
    "component": "Auth",
    "mode": "NSA",
+   "fight_mapping": [
+    "FGT1557.501"
+   ],
    "attack_mapping": "T1557",
    "prior": 0.23615384615384633,
    "parents": [
@@ -92,7 +102,10 @@
    "owasp_likelihood": 5.1,
    "component": "Core/SBA",
    "mode": "SA",
-   "attack_mapping": "T1553.006",
+   "fight_mapping": [
+    "FGT5007"
+   ],
+   "attack_mapping": "none",
    "prior": 0.19846153846153844,
    "parents": [
     "IS-SA"
@@ -106,6 +119,9 @@
    "owasp_likelihood": 5.5,
    "component": "Core/SBA",
    "mode": "SA",
+   "fight_mapping": [
+    "FGT1190"
+   ],
    "attack_mapping": "T1190",
    "prior": 0.3492307692307693,
    "parents": [
@@ -121,6 +137,9 @@
    "owasp_likelihood": 6.4,
    "component": "Core/SBA",
    "mode": "SA",
+   "fight_mapping": [
+    "FGT1498.501"
+   ],
    "attack_mapping": "T1498",
    "prior": 0.6884615384615386,
    "parents": [
@@ -135,7 +154,10 @@
    "owasp_likelihood": 5.0,
    "component": "Edge/MEC",
    "mode": "SA",
-   "attack_mapping": "T1195.002",
+   "fight_mapping": [
+    "FGT5013"
+   ],
+   "attack_mapping": "none",
    "prior": 0.1607692307692309,
    "parents": [
     "IS-SA"
@@ -149,7 +171,10 @@
    "owasp_likelihood": 5.6,
    "component": "Edge/MEC",
    "mode": "SA",
-   "attack_mapping": "T1195.001",
+   "fight_mapping": [
+    "FGT1195.002"
+   ],
+   "attack_mapping": "T1195.002",
    "prior": 0.38692307692307687,
    "parents": [
     "IS-SA"
@@ -163,7 +188,11 @@
    "owasp_likelihood": 5.8,
    "component": "Edge/MEC",
    "mode": "SA",
-   "attack_mapping": "T1005",
+   "fight_mapping": [
+    "FGT1040",
+    "FGT1609.501"
+   ],
+   "attack_mapping": "T1040, T1005*",
    "prior": 0.4623076923076923,
    "parents": [
     "IS-SA"
@@ -177,6 +206,9 @@
    "owasp_likelihood": 5.0,
    "component": "Slicing",
    "mode": "SA",
+   "fight_mapping": [
+    "FGT1498.502"
+   ],
    "attack_mapping": "T1498",
    "prior": 0.1607692307692309,
    "parents": [
@@ -191,7 +223,10 @@
    "owasp_likelihood": 5.0,
    "component": "Slicing",
    "mode": "SA",
-   "attack_mapping": "T1496",
+   "fight_mapping": [
+    "FGT1599.502"
+   ],
+   "attack_mapping": "T1496*",
    "prior": 0.1607692307692309,
    "parents": [
     "IS-PHYSICAL"
@@ -205,7 +240,11 @@
    "owasp_likelihood": 4.6,
    "component": "Slicing",
    "mode": "SA",
-   "attack_mapping": "T1548",
+   "fight_mapping": [
+    "FGT5027",
+    "FGT5043.001"
+   ],
+   "attack_mapping": "T1548*",
    "prior": 0.01,
    "parents": [
     "IS-INSIDER"
@@ -219,6 +258,10 @@
    "owasp_likelihood": 5.1,
    "component": "Auth",
    "mode": "SA",
+   "fight_mapping": [
+    "FGT5019",
+    "FGT5012.006"
+   ],
    "attack_mapping": "T1589*",
    "prior": 0.19846153846153844,
    "parents": [
@@ -233,6 +276,10 @@
    "owasp_likelihood": 4.8,
    "component": "Auth",
    "mode": "NSA-to-SA",
+   "fight_mapping": [
+    "FGT5019",
+    "FGT5012.006"
+   ],
    "attack_mapping": "T1589*",
    "prior": 0.08538461538461543,
    "parents": [
@@ -247,7 +294,10 @@
    "owasp_likelihood": 5.8,
    "component": "Auth",
    "mode": "SA",
-   "attack_mapping": "T1557",
+   "fight_mapping": [
+    "FGT1499.503"
+   ],
+   "attack_mapping": "T1499",
    "prior": 0.4623076923076923,
    "parents": [
     "IS-SA"

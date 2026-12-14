@@ -20,23 +20,45 @@ EPS = 0.01
 L_MIN, L_MAX = 4.6, 7.2
 
 # (id, name, layer, owasp_likelihood or None, component, mode, attack)
+# attack = Enterprise ATT&CK identifier (secondary; v20). '*' marks an analogical
+# mapping; 'none' means no Enterprise technique describes the behaviour.
 THREATS = [
-    ("V-T01", "Downgrade Attack", "vuln", 6.9, "Auth", "NSA", "T1562.001"),
+    ("V-T01", "Downgrade Attack", "vuln", 6.9, "Auth", "NSA", "T1689"),
     ("V-T02", "IMSI Catcher", "vuln", 7.2, "Auth", "NSA", "T1589*"),
     ("V-T03", "EPS-AKA Mismatch", "vuln", 5.2, "Auth", "NSA", "T1557"),
-    ("V-T04", "Unauthorised NF Registration", "vuln", 5.1, "Core/SBA", "SA", "T1553.006"),
+    ("V-T04", "Unauthorised NF Registration", "vuln", 5.1, "Core/SBA", "SA", "none"),
     ("V-T05", "API Abuse (HTTP/2 SBI)", "vuln", 5.5, "Core/SBA", "SA", "T1190"),
     ("V-T06", "Signalling Storm", "vuln", 6.4, "Core/SBA", "SA", "T1498"),
-    ("V-T07", "Rogue Edge Node", "vuln", 5.0, "Edge/MEC", "SA", "T1195.002"),
-    ("V-T08", "Third-party App Compromise", "vuln", 5.6, "Edge/MEC", "SA", "T1195.001"),
-    ("V-T09", "Edge Data Exposure", "vuln", 5.8, "Edge/MEC", "SA", "T1005"),
+    ("V-T07", "Rogue Edge Node", "vuln", 5.0, "Edge/MEC", "SA", "none"),
+    ("V-T08", "Third-party App Compromise", "vuln", 5.6, "Edge/MEC", "SA", "T1195.002"),
+    ("V-T09", "Edge Data Exposure", "vuln", 5.8, "Edge/MEC", "SA", "T1040, T1005*"),
     ("V-T10", "Cross-slice DoS", "vuln", 5.0, "Slicing", "SA", "T1498"),
-    ("V-T11", "Resource Hijacking", "vuln", 5.0, "Slicing", "SA", "T1496"),
-    ("V-T12", "Slice Policy Bypass", "vuln", 4.6, "Slicing", "SA", "T1548"),
+    ("V-T11", "Resource Hijacking", "vuln", 5.0, "Slicing", "SA", "T1496*"),
+    ("V-T12", "Slice Policy Bypass", "vuln", 4.6, "Slicing", "SA", "T1548*"),
     ("V-T13", "SUCI Replay", "vuln", 5.1, "Auth", "SA", "T1589*"),
     ("V-T14", "SUPI De-anonymisation", "vuln", 4.8, "Auth", "NSA-to-SA", "T1589*"),
-    ("V-T15", "Authentication Sync Failure", "vuln", 5.8, "Auth", "SA", "T1557"),
+    ("V-T15", "Authentication Sync Failure", "vuln", 5.8, "Auth", "SA", "T1499"),
 ]
+
+# Primary technique mapping: MITRE FiGHT v3.1.0 identifiers (labels only; not used
+# in inference).
+FIGHT = {
+    "V-T01": ["FGT1562.501"],
+    "V-T02": ["FGT5019.004", "FGT1583.501"],
+    "V-T03": ["FGT1557.501"],
+    "V-T04": ["FGT5007"],
+    "V-T05": ["FGT1190"],
+    "V-T06": ["FGT1498.501"],
+    "V-T07": ["FGT5013"],
+    "V-T08": ["FGT1195.002"],
+    "V-T09": ["FGT1040", "FGT1609.501"],
+    "V-T10": ["FGT1498.502"],
+    "V-T11": ["FGT1599.502"],
+    "V-T12": ["FGT5027", "FGT5043.001"],
+    "V-T13": ["FGT5019", "FGT5012.006"],
+    "V-T14": ["FGT5019", "FGT5012.006"],
+    "V-T15": ["FGT1499.503"],
+}
 
 INITIAL = [
     ("IS-NSA", "NSA Deployment"), ("IS-SA", "SA Deployment"),

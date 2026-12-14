@@ -2,7 +2,7 @@
 """Regenerates the machine-readable data files of this artifact from the
 model definitions in simulation.py and the OWASP scoring of the paper:
 
-  attack_graph.json     35 nodes + 53 edges + parameters + ATT&CK mappings
+  attack_graph.json     35 nodes + 53 edges + parameters + FiGHT and ATT&CK mappings
   edge_list.csv         53 edges (source, target, logic, label)
   probability_matrix.csv  priors for all 35 nodes (+ Eq. 3 parameters)
   cnf_cpt.csv           full 64-entry CPT of C-NF (six parents)
@@ -13,7 +13,7 @@ import csv
 import itertools
 import json
 
-from simulation import (THREATS, INITIAL, COMPROMISE, IMPACT, EDGES, NODES,
+from simulation import (FIGHT, THREATS, INITIAL, COMPROMISE, IMPACT, EDGES, NODES,
                         VULN_IDS, PARENTS, base_priors, eq3_prior,
                         noisy_or, LAM, W, EPS, L_MIN, L_MAX)
 
@@ -59,7 +59,8 @@ def main():
     for tid, name, _, lik, comp, mode, attck in THREATS:
         nodes.append({"id": tid, "name": name, "layer": 2, "type": "vulnerability",
                       "owasp_likelihood": lik, "component": comp, "mode": mode,
-                      "attack_mapping": attck, "prior": priors[tid],
+                      "fight_mapping": FIGHT[tid], "attack_mapping": attck,
+                      "prior": priors[tid],
                       "parents": PARENTS[tid]})
     for cid, name in COMPROMISE:
         nodes.append({"id": cid, "name": name, "layer": 3, "type": "compromise",
