@@ -1,0 +1,6 @@
+threats,what_they_share
+"T06, T10",Both end in AMF overload; the entry vectors differ (SMS over NAS from a botnet of UEs; inter-slice switching from compromised UEs)
+"T01, T03","Both draw on Karakoc et al.; T01 is the inter-generation downgrade, T03 the bidding-down of the NSA cipher"
+"T13, T14","Both rest on Chlosta et al.: T13 is the mechanism (reuse of a known SUCI), T14 its result (linking of identities)"
+"T02, T13, T14",Identity threats mapped to the same FiGHT parent technique (FGT5019)
+"T07, T08",Edge platform and edge application; both E4

@@ -1,4 +1,4 @@
-# 5G PASTA Bayesian Attack Graph — Analysis Artifact
+# 5G PASTA Threat Modelling: Analysis Artifact
 
 Machine-readable data and exact-inference code for the 35-node Bayesian
 Attack Graph (BAG), shared by two companion papers: "PASTA-Based 5G Network
@@ -7,6 +7,34 @@ Threat Modelling: ATT&CK-Mapped Kill Chains for NSA and SA Deployments"
 "Deployment-Conditional Risk Propagation in 5G: Exact Bayesian Attack Graph
 Inference over an ATT&CK-Mapped Threat Catalogue" (priors, posteriors,
 sensitivity, mitigation leverage).
+
+## Paper A: threat catalogue and scoring
+
+Everything the paper "PASTA-Based 5G Network Threat Modelling: ATT&CK-Mapped
+Kill Chains for NSA and SA Deployments" refers to as the open artifact:
+
+| File | Description |
+|---|---|
+| `paper-a/threat_catalogue.csv` | The 15 threats (T01 to T15): component, deployment mode, FiGHT v3.1.0 technique(s), Enterprise ATT&CK v20.1 identifier(s) with mapping type (direct or analogical), exact Likelihood and Impact, severity class |
+| `paper-a/evidence_matrix.csv` | Per threat: the published study behind the evidence level (E1 to E4), what it showed, where the evidence stops, and the FiGHT status of the mapped technique |
+| `paper-a/threat_overlaps.csv` | Threats that share a mechanism or a source and are not independent observations |
+| `paper-a/kill_chains.json` | The two kill chains (one per mode): stage, FiGHT tactic and technique, catalogue threat or supporting technique, evidence |
+| `paper-a/mitigation_mapping.csv` | Per threat: pre-mitigation scores, the TS 33.501 (V17.8.0) control cited in the paper, and the post-mitigation values, which are illustrative residual estimates |
+| `paper-a/rubric.md`, `paper-a/rubric_anchors.csv` | Scoring rubric: OWASP anchors for the 16 sub-factors, the common scenario, the rule for intermediate values and the authors' reading notes for 5G |
+| `owasp_scoring.csv` | The 240 sub-factor scores (15 threats x 16 sub-factors) with group averages |
+| `owasp_perturbation.py` | Severity classes under the OWASP matrix, uniform shifts from -3 to +3 with the class of each threat, Monte Carlo perturbation, correlated SA Likelihood scenario |
+
+The files under `paper-a/` are exported from the LaTeX tables of the paper, so
+they cannot drift from it. The scores are the authors' expert judgement; the
+paper reports how the classes move under scoring error and does not claim that
+the scores are validated. A per-score rationale table is not part of this
+release.
+
+To reproduce the classification and sensitivity results of the paper:
+
+```bash
+python3 owasp_perturbation.py
+```
 
 ## Contents
 
