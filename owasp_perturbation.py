@@ -19,7 +19,8 @@ MEDIUM from 3 to below 6, HIGH from 6 to 9) and combined:
 
 Three analyses are reported.
 
-1. Uniform shift: all 16 sub-factors of every threat moved by -1 or +1.
+1. Uniform shift: all 16 sub-factors of every threat moved by the same
+   amount, from -3 to +3, with the class of each threat under each shift.
 2. Independent perturbation: every sub-factor score moved independently,
    under two models, {-1, +1} and {-1, 0, +1}, each with equal
    probability, clamped to the 0--9 scale.
@@ -61,6 +62,9 @@ MATRIX = {
     ("M", "L"): "LOW", ("L", "M"): "LOW",
     ("L", "L"): "NOTE",
 }
+
+
+RANK = {"CRITICAL": 4, "HIGH": 3, "MEDIUM": 2, "LOW": 1, "NOTE": 0}
 
 
 def band(x):
@@ -108,21 +112,30 @@ def counts(c, group):
 def uniform_shift():
     print("1. Uniform shift of all 16 sub-factors")
     print(f"{'scenario':<10} {'group':<4} CRIT HIGH MED  LOW  NOTE")
-    for name, delta in (("baseline", 0), ("-1", -1), ("+1", 1)):
+    for delta in range(-3, 4):
+        name = "baseline" if delta == 0 else f"{delta:+d}"
         c = classify(shifted(delta))
         for gname, group in (("NSA", NSA), ("SA", SA)):
             k = counts(c, group)
             print(f"{name:<10} {gname:<4} {k['CRITICAL']:<4} {k['HIGH']:<4} "
                   f"{k['MEDIUM']:<4} {k['LOW']:<4} {k['NOTE']}")
-        changed = {t: c[t] for t in VULN_IDS}
-        print("          ", changed)
+    print()
+    print("   Class of each threat under each shift (-3 .. +3)")
+    table = {d: classify(shifted(d)) for d in range(-3, 4)}
+    for t in VULN_IDS:
+        print(f"   {t}  " + "  ".join(f"{table[d][t]:<8}" for d in range(-3, 4)))
+    for d in range(-3, 4):
+        best = max(RANK[v] for v in table[d].values())
+        legacy = [t for t in NSA if RANK[table[d][t]] == best]
+        print(f"   shift {d:+d}: highest occupied class held by NSA threats {legacy}")
 
 
 def independent(n, steps, label):
     rng = random.Random(SEED)
     base = classify(OWASP)
     stat = {"nsa_ge1_critical": 0, "sa_zero_critical": 0,
-            "joint": 0, "all_15_classes_unchanged": 0}
+            "joint": 0, "all_15_classes_unchanged": 0,
+            "nsa_in_top_class": 0, "nsa_alone_in_top_class": 0}
     lo, hi = 99, -1
     for _ in range(n):
         s = {}
@@ -140,6 +153,11 @@ def independent(n, steps, label):
         stat["sa_zero_critical"] += b
         stat["joint"] += a and b
         stat["all_15_classes_unchanged"] += c == base
+        best = max(RANK[v] for v in c.values())
+        nsa_top = any(RANK[v] == best for v in nsa)
+        stat["nsa_in_top_class"] += nsa_top
+        stat["nsa_alone_in_top_class"] += (
+            nsa_top and not any(RANK[v] == best for v in sa))
         lo, hi = min(lo, sa.count("HIGH")), max(hi, sa.count("HIGH"))
     print(f"2. Independent perturbation, steps {label}, N = {n}")
     for k, v in stat.items():

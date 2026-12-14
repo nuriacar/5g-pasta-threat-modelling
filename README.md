@@ -22,7 +22,7 @@ sensitivity, mitigation leverage).
 | `sensitivity.py` | Prior-perturbation analysis: ±10% and ±20% on all 15 vulnerability priors |
 | `mitigation_leverage.py` | Mitigation-leverage sweep: each vulnerability prior in turn reduced to 0.05; ranks all 15 threats by aggregate impact-node reduction (reproduces the invariant top-5 set) |
 | `root_prior_sensitivity.py` | Impact posteriors under IS-INSIDER/IS-PHYSICAL varied over {0.2, 0.5, 0.8} (nine configurations) |
-| `owasp_perturbation.py` | Flat-score classification analysis under the OWASP severity matrix: uniform ±1 shift, independent Monte Carlo perturbation of all 240 sub-factors (steps ±1 and −1/0/+1; fixed seed, 100,000 replicates by default), and a correlated SA Likelihood scenario |
+| `owasp_perturbation.py` | Flat-score classification analysis under the OWASP severity matrix: uniform shift from −3 to +3 with per-threat classes, independent Monte Carlo perturbation of all 240 sub-factors (steps ±1 and −1/0/+1; fixed seed, 100,000 replicates by default), and a correlated SA Likelihood scenario |
 | `build_data_files.py` | Regenerates all data files above from the model definitions |
 
 ## Model
