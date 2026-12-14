@@ -3,7 +3,7 @@
 Machine-readable data and exact-inference code for the 35-node Bayesian
 Attack Graph (BAG), shared by two companion papers: "PASTA-Based 5G Network
 Threat Modelling: ATT&CK-Mapped Kill Chains for NSA and SA Deployments"
-(threat catalogue, OWASP scoring, bootstrap stability) and
+(threat catalogue, OWASP scoring, perturbation analysis) and
 "Deployment-Conditional Risk Propagation in 5G: Exact Bayesian Attack Graph
 Inference over an ATT&CK-Mapped Threat Catalogue" (priors, posteriors,
 sensitivity, mitigation leverage).
@@ -22,7 +22,7 @@ sensitivity, mitigation leverage).
 | `sensitivity.py` | Prior-perturbation analysis: ±10% and ±20% on all 15 vulnerability priors |
 | `mitigation_leverage.py` | Mitigation-leverage sweep: each vulnerability prior in turn reduced to 0.05; ranks all 15 threats by aggregate impact-node reduction (reproduces the invariant top-5 set) |
 | `root_prior_sensitivity.py` | Impact posteriors under IS-INSIDER/IS-PHYSICAL varied over {0.2, 0.5, 0.8} (nine configurations) |
-| `owasp_bootstrap.py` | Flat-score classification stress test: all 240 sub-factors independently resampled by ±1 (fixed seed, 100,000 replicates by default) |
+| `owasp_perturbation.py` | Flat-score classification analysis under the OWASP severity matrix: uniform ±1 shift, independent Monte Carlo perturbation of all 240 sub-factors (steps ±1 and −1/0/+1; fixed seed, 100,000 replicates by default), and a correlated SA Likelihood scenario |
 | `build_data_files.py` | Regenerates all data files above from the model definitions |
 
 ## Model
@@ -73,11 +73,15 @@ quantifies a small increase (−0.004 aggregate) rather than a reduction.
 The root-prior sweep (`root_prior_sensitivity.py`) keeps I-SERVICE
 highest and I-INTEGRITY lowest in all nine configurations; the middle
 pair (I-PRIVACY, I-DATA) swaps in three of nine, tracking whether
-physical-RAN or insider paths dominate. The flat-score bootstrap
-(`owasp_bootstrap.py`) keeps at least one 4G legacy threat CRITICAL in
-94.6% of replicates and SA CRITICAL-free in 74.1% (joint: 70.1%);
-independent one-step disagreement is markedly gentler than the uniform
-+1 shift, which drives five SA threats to CRITICAL with certainty.
+physical-RAN or insider paths dominate. The flat-score perturbation analysis
+(`owasp_perturbation.py`) is a Monte Carlo analysis, not a bootstrap, and
+it is not a model of how experts actually disagree. With independent
+steps of ±1 it keeps at least one 4G legacy threat CRITICAL in 94.7% of
+replicates and SA CRITICAL-free in 74.1% (joint: 70.1%); with steps of
+−1, 0 and +1 the figures are 97.4%, 83.5% and 81.2%. Raising the SA
+Likelihood sub-factors together by 0.5, 1.0 and 1.5 moves one, three and
+five SA threats to CRITICAL. Severity classes follow the OWASP overall
+severity matrix.
 
 ## License
 
