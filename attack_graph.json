@@ -105,7 +105,7 @@
    "fight_mapping": [
     "FGT5007"
    ],
-   "attack_mapping": "none",
+   "attack_mapping": "T1136*",
    "prior": 0.19846153846153844,
    "parents": [
     "IS-SA"
@@ -157,7 +157,7 @@
    "fight_mapping": [
     "FGT5013"
    ],
-   "attack_mapping": "none",
+   "attack_mapping": "T1610*",
    "prior": 0.1607692307692309,
    "parents": [
     "IS-SA"

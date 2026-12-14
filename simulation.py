@@ -20,16 +20,16 @@ EPS = 0.01
 L_MIN, L_MAX = 4.6, 7.2
 
 # (id, name, layer, owasp_likelihood or None, component, mode, attack)
-# attack = Enterprise ATT&CK identifier (secondary; v20). '*' marks an analogical
-# mapping; 'none' means no Enterprise technique describes the behaviour.
+# attack = Enterprise ATT&CK identifier (secondary; v20.1). '*' marks an analogical
+# mapping.
 THREATS = [
     ("V-T01", "Downgrade Attack", "vuln", 6.9, "Auth", "NSA", "T1689"),
     ("V-T02", "IMSI Catcher", "vuln", 7.2, "Auth", "NSA", "T1589*"),
     ("V-T03", "EPS-AKA Mismatch", "vuln", 5.2, "Auth", "NSA", "T1557"),
-    ("V-T04", "Unauthorised NF Registration", "vuln", 5.1, "Core/SBA", "SA", "none"),
+    ("V-T04", "Unauthorised NF Registration", "vuln", 5.1, "Core/SBA", "SA", "T1136*"),
     ("V-T05", "API Abuse (HTTP/2 SBI)", "vuln", 5.5, "Core/SBA", "SA", "T1190"),
     ("V-T06", "Signalling Storm", "vuln", 6.4, "Core/SBA", "SA", "T1498"),
-    ("V-T07", "Rogue Edge Node", "vuln", 5.0, "Edge/MEC", "SA", "none"),
+    ("V-T07", "Rogue Edge Node", "vuln", 5.0, "Edge/MEC", "SA", "T1610*"),
     ("V-T08", "Third-party App Compromise", "vuln", 5.6, "Edge/MEC", "SA", "T1195.002"),
     ("V-T09", "Edge Data Exposure", "vuln", 5.8, "Edge/MEC", "SA", "T1040, T1005*"),
     ("V-T10", "Cross-slice DoS", "vuln", 5.0, "Slicing", "SA", "T1498"),
