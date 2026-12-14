@@ -21,7 +21,7 @@ Kill Chains for NSA and SA Deployments" refers to as the open artifact:
 | `paper-a/kill_chains.json` | The two kill chains (one per mode): stage, FiGHT tactic and technique, catalogue threat or supporting technique, evidence |
 | `paper-a/mitigation_mapping.csv` | Per threat: pre-mitigation scores, the TS 33.501 (V17.8.0) control cited in the paper, and the post-mitigation values, which are illustrative residual estimates |
 | `paper-a/rubric.md`, `paper-a/rubric_anchors.csv` | Scoring rubric: OWASP anchors for the 16 sub-factors, the common scenario, the rule for intermediate values and the authors' reading notes for 5G |
-| `paper-a/score_rationale.csv` | Reasoning recorded by the authors for two representative sub-factor scores per threat (for T08 one statement covers all sixteen); 28 of the 240 scores individually, as in Supplementary S11 |
+| `paper-a/score_rationale.csv` | Reasoning recorded by the authors for two representative sub-factor scores per threat (for T08 one statement covers all sixteen); 28 of the 240 scores individually, as in Supplementary S11. Six statements that do not fit the OWASP definition of their sub-factor are marked in the text; the scores were left as recorded |
 | `owasp_scoring.csv` | The 240 sub-factor scores (15 threats x 16 sub-factors) with group averages |
 | `owasp_perturbation.py` | Severity classes under the OWASP matrix, uniform shifts from -3 to +3 with the class of each threat, Monte Carlo perturbation, correlated SA Likelihood scenario |
 
