@@ -129,7 +129,7 @@ def main():
     # sub-factors the cited 3GPP control directly addresses; all other
     # sub-factors are unchanged (paper Table `tab:mitigation`).
     # control_reference follows the paper table (clauses of TS 33.501
-    # V17.8.0); paper-a/mitigation_mapping.csv gives the full wording.
+    # V17.8.0); threat-model/mitigation_mapping.csv gives the full wording.
     MITIGATION = {
         "V-T01": ("TS 33.501 §5.1.1", 6.3, 5.8,
                   "anti-downgrade; likelihood-only effect"),
