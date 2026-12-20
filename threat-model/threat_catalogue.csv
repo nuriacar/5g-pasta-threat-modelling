@@ -1,5 +1,5 @@
 id,threat,component,mode,fight_v3.1.0,enterprise_attack_v20.1,enterprise_mapping,likelihood,impact,severity
-T01,Downgrade Attack,Auth,NSA,FGT1562.501,T1689,direct,6.875,6.375,CRITICAL
+T01,Downgrade Attack,Auth,NSA,FGT1562.501,T1689,analogical,6.875,6.375,CRITICAL
 T02,IMSI Catcher,Auth,NSA,"FGT5019.004, FGT1583.501",T1589,analogical,7.250,6.000,CRITICAL
 T03,EPS-AKA + 5G Radio Mismatch,Auth,NSA,FGT1557.501,T1557,direct,5.250,4.625,MEDIUM
 T04,Unauthorised NF Registration,Core/SBA,SA,FGT5007,T1136,analogical,5.125,7.500,HIGH

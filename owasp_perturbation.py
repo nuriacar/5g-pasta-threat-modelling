@@ -33,10 +33,33 @@ Usage:
     python3 owasp_perturbation.py 10000
 """
 
+import csv
+import os
 import random
 import sys
 
-from build_data_files import OWASP, VULN_IDS
+# OWASP sub-factor scores and threat identifiers. They are read from the
+# scores file shipped with this artefact, so the script is self-contained.
+# Each row of owasp_scoring.csv is a threat identifier followed by the 22
+# values indexed above (four raw TAF, TAF aggregate, four raw VF, VF
+# aggregate, Likelihood, four raw TI, TI aggregate, four raw BI, BI
+# aggregate, Impact). The aggregates are recomputed from the raw columns
+# below, so the stored aggregates are read but not used for classification.
+def _load_owasp(path):
+    ids, table = [], {}
+    with open(path, newline="") as fh:
+        reader = csv.reader(fh)
+        next(reader)  # header
+        for row in reader:
+            if not row:
+                continue
+            ids.append(row[0])
+            table[row[0]] = tuple(float(x) for x in row[1:])
+    return ids, table
+
+
+VULN_IDS, OWASP = _load_owasp(
+    os.path.join(os.path.dirname(os.path.abspath(__file__)), "owasp_scoring.csv"))
 
 # Raw sub-factor column indices within the OWASP tuples
 # (0-3 TAF, 4 TAF agg, 5-8 VF, 9 VF agg, 10 Likelihood,

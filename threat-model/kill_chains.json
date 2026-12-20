@@ -74,7 +74,7 @@
         "fight_technique_id": "FGT5027",
         "fight_technique": "Spoof Network Slice Identifier",
         "catalogue_threat": "T12",
-        "evidence": "Type-I slicing attack run against the VET5G core to evaluate a detector: Pacherkar and Yan (E3)"
+        "evidence": "Type-I slicing attack simulated on the VET5G core to evaluate a detector: Pacherkar and Yan (E3)"
       },
       {
         "stage": 5,

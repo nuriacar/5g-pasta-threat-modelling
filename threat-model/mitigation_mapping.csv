@@ -2,7 +2,7 @@ id,threat,mode,pre_mitigation,ts_33.501_control,post_mitigation_illustrative
 T01,Downgrade Attack,NSA,6.9 / 6.4 (CRITICAL),TS 33.501 §5.1.1 (bidding down mitigation),6.3 / 5.8 (HIGH)
 T02,IMSI Catcher,NSA,7.2 / 6.0 (CRITICAL),N/A (4G EPC limitation),7.2 / 6.0 (CRITICAL)
 T03,EPS-AKA + 5G Radio Mismatch,NSA,5.2 / 4.6 (MEDIUM),N/A (EPS security applies; TS 33.501 §6.1 is not used in NSA),5.2 / 4.6 (MEDIUM)
-T04,Unauthorised NF Reg,SA,5.1 / 7.5 (HIGH),"TS 33.501 §13.1, §13.3.1 (transport protection; mutual authentication of NF and NRF)",4.5 / 5.5 (MEDIUM)
+T04,Unauthorised NF Reg,SA,5.1 / 7.5 (HIGH),"TS 33.501 §13.1, §13.3.1 (transport protection; mutual authentication of NF and NRF; NRF decides whether the NF is authorised to register)",4.5 / 5.5 (MEDIUM)
 T05,API Abuse,SA,5.5 / 6.5 (HIGH),TS 33.501 §13.4.1 (OAuth 2.0 based authorisation),4.8 / 5.2 (MEDIUM)
 T06,Signalling Storm,SA,6.4 / 4.1 (HIGH),No direct clause; nearest TS 33.501 §6.4.7 (protection of SMS over NAS),5.2 / 3.5 (MEDIUM)
 T07,Rogue Edge Node,SA,5.0 / 7.4 (HIGH),TS 33.501 Annex T (network exposure to edge application servers only),4.5 / 5.8 (MEDIUM)

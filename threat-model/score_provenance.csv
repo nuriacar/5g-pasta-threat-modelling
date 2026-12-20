@@ -1,20 +1,20 @@
 id,sub_factor,column,score,owasp_anchor_at_score,nearest_anchor_below,nearest_anchor_above,threat_level_source,evidence_level,recorded_reasoning
-T01,Skill level,skill_level,7,,6: Network and programming skills,9: Security penetration skills,Wani et al.,E1,Exploiting the TAU Reject takes protocol-level expertise of the kind shown by Karakoc et al.
-T01,Motive,motive,6,,4: Possible reward,9: High reward,Wani et al.,E1,
-T01,Opportunity,opportunity,7,Some access or resources required,4: Special access or resources required,9: No access or resources required,Wani et al.,E1,
-T01,Size,size,7,,6: Authenticated users,9: Anonymous Internet users,Wani et al.,E1,
-T01,Ease of discovery,ease_of_discovery,7,Easy,3: Difficult,9: Automated tools available,Wani et al.,E1,
-T01,Ease of exploit,ease_of_exploit,8,,5: Easy,9: Automated tools available,Wani et al.,E1,Wani et al. ran the attack with an adapted open-source srsRAN base station; four of the eight commercial UEs they tested stayed on the 2G base station
-T01,Awareness,awareness,7,,6: Obvious,9: Public knowledge,Wani et al.,E1,
-T01,Intrusion detection,intrusion_detection,6,,3: Logged and reviewed,8: Logged without review,Wani et al.,E1,
-T01,Loss of confidentiality,loss_confidentiality,4,,2: Minimal non-sensitive data disclosed,6: Minimal critical data disclosed; 6: Extensive non-sensitive data disclosed,Wani et al.,E1,
-T01,Loss of integrity,loss_integrity,5,Extensive slightly corrupt data,3: Minimal seriously corrupt data,7: Extensive seriously corrupt data,Wani et al.,E1,
-T01,Loss of availability,loss_availability,7,Extensive primary services interrupted,5: Minimal primary services interrupted; 5: Extensive secondary services interrupted,9: All services completely lost,Wani et al.,E1,
-T01,Loss of accountability,loss_accountability,5,,1: Fully traceable,7: Possibly traceable,Wani et al.,E1,
-T01,Financial damage,financial_damage,7,Significant effect on annual profit,3: Minor effect on annual profit,9: Bankruptcy,Wani et al.,E1,
-T01,Reputation damage,reputation_damage,8,,5: Loss of goodwill,9: Brand damage,Wani et al.,E1,
-T01,Non-compliance,non_compliance,7,High profile violation,5: Clear violation,,Wani et al.,E1,
-T01,Privacy violation,privacy_violation,8,,7: Thousands of people,9: Millions of people,Wani et al.,E1,
+T01,Skill level,skill_level,7,,6: Network and programming skills,9: Security penetration skills,Wani et al.; Karakoc et al.,E1,Exploiting the TAU Reject takes protocol-level expertise of the kind shown by Karakoc et al.
+T01,Motive,motive,6,,4: Possible reward,9: High reward,Wani et al.; Karakoc et al.,E1,
+T01,Opportunity,opportunity,7,Some access or resources required,4: Special access or resources required,9: No access or resources required,Wani et al.; Karakoc et al.,E1,
+T01,Size,size,7,,6: Authenticated users,9: Anonymous Internet users,Wani et al.; Karakoc et al.,E1,
+T01,Ease of discovery,ease_of_discovery,7,Easy,3: Difficult,9: Automated tools available,Wani et al.; Karakoc et al.,E1,
+T01,Ease of exploit,ease_of_exploit,8,,5: Easy,9: Automated tools available,Wani et al.; Karakoc et al.,E1,Wani et al. ran the attack with an adapted open-source srsRAN base station; four of the eight commercial UEs they tested stayed on the 2G base station
+T01,Awareness,awareness,7,,6: Obvious,9: Public knowledge,Wani et al.; Karakoc et al.,E1,
+T01,Intrusion detection,intrusion_detection,6,,3: Logged and reviewed,8: Logged without review,Wani et al.; Karakoc et al.,E1,
+T01,Loss of confidentiality,loss_confidentiality,4,,2: Minimal non-sensitive data disclosed,6: Minimal critical data disclosed; 6: Extensive non-sensitive data disclosed,Wani et al.; Karakoc et al.,E1,
+T01,Loss of integrity,loss_integrity,5,Extensive slightly corrupt data,3: Minimal seriously corrupt data,7: Extensive seriously corrupt data,Wani et al.; Karakoc et al.,E1,
+T01,Loss of availability,loss_availability,7,Extensive primary services interrupted,5: Minimal primary services interrupted; 5: Extensive secondary services interrupted,9: All services completely lost,Wani et al.; Karakoc et al.,E1,
+T01,Loss of accountability,loss_accountability,5,,1: Fully traceable,7: Possibly traceable,Wani et al.; Karakoc et al.,E1,
+T01,Financial damage,financial_damage,7,Significant effect on annual profit,3: Minor effect on annual profit,9: Bankruptcy,Wani et al.; Karakoc et al.,E1,
+T01,Reputation damage,reputation_damage,8,,5: Loss of goodwill,9: Brand damage,Wani et al.; Karakoc et al.,E1,
+T01,Non-compliance,non_compliance,7,High profile violation,5: Clear violation,,Wani et al.; Karakoc et al.,E1,
+T01,Privacy violation,privacy_violation,8,,7: Thousands of people,9: Millions of people,Wani et al.; Karakoc et al.,E1,
 T02,Skill level,skill_level,7,,6: Network and programming skills,9: Security penetration skills,Wani et al.,E1,
 T02,Motive,motive,7,,4: Possible reward,9: High reward,Wani et al.,E1,
 T02,Opportunity,opportunity,7,Some access or resources required,4: Special access or resources required,9: No access or resources required,Wani et al.,E1,"Passive IMSI interception needs only proximity to the victim, and identity concealment is not usable in NSA (Holtrup et al.)"
@@ -31,7 +31,7 @@ T02,Financial damage,financial_damage,7,Significant effect on annual profit,3: M
 T02,Reputation damage,reputation_damage,8,,5: Loss of goodwill,9: Brand damage,Wani et al.,E1,
 T02,Non-compliance,non_compliance,6,,5: Clear violation,7: High profile violation,Wani et al.,E1,
 T02,Privacy violation,privacy_violation,8,,7: Thousands of people,9: Millions of people,Wani et al.,E1,Exposure of subscriber identity is a privacy violation at scale with regulatory consequences (GDPR; NIS2 for the providers it covers)
-T03,Skill level,skill_level,5,Advanced computer user,3: Some technical skills,6: Network and programming skills,Karakoc et al.,E1,The attacker must know both the EPS-AKA and the 5G-AKA procedure but needs no custom hardware; Karakoc et al. work with software-defined radios and open-source network software
+T03,Skill level,skill_level,5,Advanced computer user,3: Some technical skills,6: Network and programming skills,Karakoc et al.,E1,The attacker must know the EPS attach and security mode procedures and the NSA capability negotiation but needs no custom hardware; Karakoc et al. work with software-defined radios and open-source network software
 T03,Motive,motive,5,,4: Possible reward,9: High reward,Karakoc et al.,E1,
 T03,Opportunity,opportunity,6,,4: Special access or resources required,7: Some access or resources required,Karakoc et al.,E1,
 T03,Size,size,6,Authenticated users,5: Partners,9: Anonymous Internet users,Karakoc et al.,E1,
@@ -81,7 +81,7 @@ T05,Non-compliance,non_compliance,6,,5: Clear violation,7: High profile violatio
 T05,Privacy violation,privacy_violation,7,Thousands of people,5: Hundreds of people,9: Millions of people,Dolente et al.,E1,
 T06,Skill level,skill_level,6,Network and programming skills,5: Advanced computer user,9: Security penetration skills,Pacherkar and Yan,E3,
 T06,Motive,motive,6,,4: Possible reward,9: High reward,Pacherkar and Yan,E3,
-T06,Opportunity,opportunity,7,Some access or resources required,4: Special access or resources required,9: No access or resources required,Pacherkar and Yan,E3,SMS over NAS gives any subscriber with SMS capability a way to load the control plane (Pacherkar and Yan)
+T06,Opportunity,opportunity,7,Some access or resources required,4: Special access or resources required,9: No access or resources required,Pacherkar and Yan,E3,SMS over NAS gives subscriber devices with SMS capability a way to load the control plane; Pacherkar and Yan describe the attack as launched from a botnet of such devices
 T06,Size,size,6,Authenticated users,5: Partners,9: Anonymous Internet users,Pacherkar and Yan,E3,
 T06,Ease of discovery,ease_of_discovery,7,Easy,3: Difficult,9: Automated tools available,Pacherkar and Yan,E3,
 T06,Ease of exploit,ease_of_exploit,7,,5: Easy,9: Automated tools available,Pacherkar and Yan,E3,
@@ -89,7 +89,7 @@ T06,Awareness,awareness,6,Obvious,4: Hidden,9: Public knowledge,Pacherkar and Ya
 T06,Intrusion detection,intrusion_detection,6,,3: Logged and reviewed,8: Logged without review,Pacherkar and Yan,E3,
 T06,Loss of confidentiality,loss_confidentiality,4,,2: Minimal non-sensitive data disclosed,6: Minimal critical data disclosed; 6: Extensive non-sensitive data disclosed,Pacherkar and Yan,E3,
 T06,Loss of integrity,loss_integrity,3,Minimal seriously corrupt data,1: Minimal slightly corrupt data,5: Extensive slightly corrupt data,Pacherkar and Yan,E3,
-T06,Loss of availability,loss_availability,5,Minimal primary services interrupted; Extensive secondary services interrupted,1: Minimal secondary services interrupted,7: Extensive primary services interrupted,Pacherkar and Yan,E3,"Signalling overload degrades network services without disabling them; the AMF takes part in most call flows, but redundancy gives partial resilience"
+T06,Loss of availability,loss_availability,5,Minimal primary services interrupted; Extensive secondary services interrupted,1: Minimal secondary services interrupted,7: Extensive primary services interrupted,Pacherkar and Yan,E3,"Signalling overload degrades network services without disabling them; the AMF takes part in many call flows, but redundancy gives partial resilience"
 T06,Loss of accountability,loss_accountability,4,,1: Fully traceable,7: Possibly traceable,Pacherkar and Yan,E3,
 T06,Financial damage,financial_damage,4,,3: Minor effect on annual profit,7: Significant effect on annual profit,Pacherkar and Yan,E3,
 T06,Reputation damage,reputation_damage,5,Loss of goodwill,4: Loss of major accounts,9: Brand damage,Pacherkar and Yan,E3,
@@ -99,7 +99,7 @@ T07,Skill level,skill_level,6,Network and programming skills,5: Advanced compute
 T07,Motive,motive,5,,4: Possible reward,9: High reward,Nencioni et al.,E4,
 T07,Opportunity,opportunity,6,,4: Special access or resources required,7: Some access or resources required,Nencioni et al.,E4,
 T07,Size,size,6,Authenticated users,5: Partners,9: Anonymous Internet users,Nencioni et al.,E4,
-T07,Ease of discovery,ease_of_discovery,4,,3: Difficult,7: Easy,Nencioni et al.,E4,"Telling a fraudulent MEC instance from a genuine one needs platform-level attestation, which is not widely deployed; Nencioni et al. note that ""a compromised MEO could have a critical impact on the functionality of the overall MEC system"". Marked: This statement concerns detection by the defender, which OWASP rates under Intrusion detection; Ease of discovery is how easily the threat agents find the vulnerability."
+T07,Ease of discovery,ease_of_discovery,4,,3: Difficult,7: Easy,Nencioni et al.,E4,"Telling a fraudulent MEC instance from a genuine one needs platform-level attestation, which is not widely deployed; Nencioni et al. note that ""[a] compromised MEO could have a critical impact on the functionality of the overall MEC system"". Marked: This statement concerns detection by the defender, which OWASP rates under Intrusion detection; Ease of discovery is how easily the threat agents find the vulnerability."
 T07,Ease of exploit,ease_of_exploit,4,,3: Difficult,5: Easy,Nencioni et al.,E4,
 T07,Awareness,awareness,5,,4: Hidden,6: Obvious,Nencioni et al.,E4,
 T07,Intrusion detection,intrusion_detection,4,,3: Logged and reviewed,8: Logged without review,Nencioni et al.,E4,
@@ -129,7 +129,7 @@ T08,Non-compliance,non_compliance,5,Clear violation,2: Minor violation,7: High p
 T08,Privacy violation,privacy_violation,5,Hundreds of people,3: One individual,7: Thousands of people,Ranaweera et al.; Madi et al.,E4,"The threat is widely documented but of moderate severity taken alone. Ranaweera et al. write that ""an infected ME App that processes the streaming content is capable of convincing the MEP and VIM to allocate unnecessary resources to exhaust the system"", but the attacker must first compromise one particular application hosted on the edge platform"
 T09,Skill level,skill_level,6,Network and programming skills,5: Advanced computer user,9: Security penetration skills,Dolente et al.,E4,
 T09,Motive,motive,5,,4: Possible reward,9: High reward,Dolente et al.,E4,
-T09,Opportunity,opportunity,7,Some access or resources required,4: Special access or resources required,9: No access or resources required,Dolente et al.,E4,"Edge hosts stand in open environments closer to the user, where their physical location is less secure than a central data centre (Nencioni et al.)"
+T09,Opportunity,opportunity,7,Some access or resources required,4: Special access or resources required,9: No access or resources required,Dolente et al.,E4,"Edge hosts stand in open environments closer to the user, where their physical location is insecure (Nencioni et al.)"
 T09,Size,size,6,Authenticated users,5: Partners,9: Anonymous Internet users,Dolente et al.,E4,
 T09,Ease of discovery,ease_of_discovery,6,,3: Difficult,7: Easy,Dolente et al.,E4,
 T09,Ease of exploit,ease_of_exploit,5,Easy,3: Difficult,9: Automated tools available,Dolente et al.,E4,
@@ -153,7 +153,7 @@ T10,Awareness,awareness,4,Hidden,1: Unknown,6: Obvious,Ayala Molina et al.,E1,
 T10,Intrusion detection,intrusion_detection,5,,3: Logged and reviewed,8: Logged without review,Ayala Molina et al.,E1,
 T10,Loss of confidentiality,loss_confidentiality,3,,2: Minimal non-sensitive data disclosed,6: Minimal critical data disclosed; 6: Extensive non-sensitive data disclosed,Ayala Molina et al.,E1,
 T10,Loss of integrity,loss_integrity,4,,3: Minimal seriously corrupt data,5: Extensive slightly corrupt data,Ayala Molina et al.,E1,
-T10,Loss of availability,loss_availability,4,,1: Minimal secondary services interrupted,5: Minimal primary services interrupted; 5: Extensive secondary services interrupted,Ayala Molina et al.,E1,"Resource exhaustion affects the shared infrastructure, but slice isolation contains part of it; Madi et al. describe how such an attack is amplified across the sites of an NFV deployment"
+T10,Loss of availability,loss_availability,4,,1: Minimal secondary services interrupted,5: Minimal primary services interrupted; 5: Extensive secondary services interrupted,Ayala Molina et al.,E1,"Resource exhaustion affects the shared infrastructure, but slice isolation contains part of it; Madi et al. describe how a DDoS attack on a virtualised function spreads to other sites of an NFV deployment when the function is scaled out"
 T10,Loss of accountability,loss_accountability,3,,1: Fully traceable,7: Possibly traceable,Ayala Molina et al.,E1,
 T10,Financial damage,financial_damage,4,,3: Minor effect on annual profit,7: Significant effect on annual profit,Ayala Molina et al.,E1,
 T10,Reputation damage,reputation_damage,4,Loss of major accounts,1: Minimal damage,5: Loss of goodwill,Ayala Molina et al.,E1,
@@ -163,7 +163,7 @@ T11,Skill level,skill_level,5,Advanced computer user,3: Some technical skills,6:
 T11,Motive,motive,5,,4: Possible reward,9: High reward,Khan et al.,E4,
 T11,Opportunity,opportunity,6,,4: Special access or resources required,7: Some access or resources required,Khan et al.,E4,
 T11,Size,size,6,Authenticated users,5: Partners,9: Anonymous Internet users,Khan et al.,E4,
-T11,Ease of discovery,ease_of_discovery,4,,3: Difficult,7: Easy,Khan et al.,E4,"3GPP mandates no runtime monitoring of resource consumption across slices; Khan et al. write that ""exhaustion of common resources for all slices provides high probability of attack on other slices too"". Marked: This statement concerns monitoring by the defender, which OWASP rates under Intrusion detection."
+T11,Ease of discovery,ease_of_discovery,4,,3: Difficult,7: Easy,Khan et al.,E4,"3GPP specifies admission control on the number of UEs and PDU sessions per slice (TS 23.501 §5.15.11) and lets the AMF and the NSSF use slice load level analytics from the NWDAF when they select slices (§5.15.5.2.1), but in TS 23.501 and TS 33.501 we found no requirement for runtime monitoring of the infrastructure resources that slices consume; Khan et al. write that ""[e]xhaustion of common resources for all slices provides high probability of attack on other slices too"". Marked: This statement concerns monitoring by the defender, which OWASP rates under Intrusion detection."
 T11,Ease of exploit,ease_of_exploit,4,,3: Difficult,5: Easy,Khan et al.,E4,
 T11,Awareness,awareness,5,,4: Hidden,6: Obvious,Khan et al.,E4,
 T11,Intrusion detection,intrusion_detection,5,,3: Logged and reviewed,8: Logged without review,Khan et al.,E4,
@@ -211,7 +211,7 @@ T14,Skill level,skill_level,6,Network and programming skills,5: Advanced compute
 T14,Motive,motive,5,,4: Possible reward,9: High reward,Chlosta et al.; Basin et al.,"E1, E2",
 T14,Opportunity,opportunity,5,,4: Special access or resources required,7: Some access or resources required,Chlosta et al.; Basin et al.,"E1, E2",
 T14,Size,size,6,Authenticated users,5: Partners,9: Anonymous Internet users,Chlosta et al.; Basin et al.,"E1, E2",
-T14,Ease of discovery,ease_of_discovery,4,,3: Difficult,7: Easy,Chlosta et al.; Basin et al.,"E1, E2","The attacker must observe the responses and distinguish a MAC failure from a synchronisation failure, as verified formally by Basin et al. and carried out over the air, in a variant applied to the SUCI, by Chlosta et al.. Marked: This statement describes what the attacker must do to carry out the attack, which OWASP rates under Ease of exploit."
+T14,Ease of discovery,ease_of_discovery,4,,3: Difficult,7: Easy,Chlosta et al.; Basin et al.,"E1, E2","The attacker must observe the responses and distinguish a MAC failure from a synchronisation failure, as verified formally by Basin et al. and carried out over the air, in a variant applied to the SUCI, by Chlosta et al. Marked: This statement describes what the attacker must do to carry out the attack, which OWASP rates under Ease of exploit."
 T14,Ease of exploit,ease_of_exploit,4,,3: Difficult,5: Easy,Chlosta et al.; Basin et al.,"E1, E2",
 T14,Awareness,awareness,4,Hidden,1: Unknown,6: Obvious,Chlosta et al.; Basin et al.,"E1, E2",
 T14,Intrusion detection,intrusion_detection,4,,3: Logged and reviewed,8: Logged without review,Chlosta et al.; Basin et al.,"E1, E2",
@@ -225,7 +225,7 @@ T14,Non-compliance,non_compliance,7,High profile violation,5: Clear violation,,C
 T14,Privacy violation,privacy_violation,9,Millions of people,7: Thousands of people,,Chlosta et al.; Basin et al.,"E1, E2",The attack defeats the main identity protection of 5G and allows a subscriber to be tracked across sessions and locations
 T15,Skill level,skill_level,6,Network and programming skills,5: Advanced computer user,9: Security penetration skills,Hussain et al.,E2,
 T15,Motive,motive,5,,4: Possible reward,9: High reward,Hussain et al.,E2,
-T15,Opportunity,opportunity,7,Some access or resources required,4: Special access or resources required,9: No access or resources required,Hussain et al.,E2,"The attacker needs only to cause failed security mode procedures; Hussain et al. name the ""lack of rate-limiting on the number of failed security mode procedure"" as the enabling condition"
+T15,Opportunity,opportunity,7,Some access or resources required,4: Special access or resources required,9: No access or resources required,Hussain et al.,E2,"The attacker, through a false base station or relay, has to cause repeated failed security mode procedures; Hussain et al. name the ""lack of rate-limiting on the number of failed security mode procedure"" as the enabling condition"
 T15,Size,size,6,Authenticated users,5: Partners,9: Anonymous Internet users,Hussain et al.,E2,
 T15,Ease of discovery,ease_of_discovery,6,,3: Difficult,7: Easy,Hussain et al.,E2,
 T15,Ease of exploit,ease_of_exploit,5,Easy,3: Difficult,9: Automated tools available,Hussain et al.,E2,
@@ -237,5 +237,5 @@ T15,Loss of availability,loss_availability,5,Minimal primary services interrupte
 T15,Loss of accountability,loss_accountability,5,,1: Fully traceable,7: Possibly traceable,Hussain et al.,E2,
 T15,Financial damage,financial_damage,5,,3: Minor effect on annual profit,7: Significant effect on annual profit,Hussain et al.,E2,
 T15,Reputation damage,reputation_damage,5,Loss of goodwill,4: Loss of major accounts,9: Brand damage,Hussain et al.,E2,
-T15,Non-compliance,non_compliance,4,,2: Minor violation,5: Clear violation,Hussain et al.,E2,The disruption lasts until the UE re-authenticates or the network-initiated update takes place (default timer 54 minutes (Hussain et al.)); this is a violation of a service level agreement and not a data breach
+T15,Non-compliance,non_compliance,4,,2: Minor violation,5: Clear violation,Hussain et al.,E2,The disruption lasts until the UE re-authenticates or the periodic update takes place (default timer 54 minutes (Hussain et al.)); this is a violation of a service level agreement and not a data breach
 T15,Privacy violation,privacy_violation,5,Hundreds of people,3: One individual,7: Thousands of people,Hussain et al.,E2,

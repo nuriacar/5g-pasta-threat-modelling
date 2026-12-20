@@ -1,5 +1,5 @@
 id,source,level,what_was_shown,limits_of_the_evidence,fight_status
-T01,Wani et al.,E1,"Fake 4G base station (srsRAN, USRP B210) against an Amarisoft Callbox NSA test network; 8 commercial UEs detached, 4 remained on 2G",Lab test network with test SIM cards,Theoretical
+T01,Wani et al.; Karakoc et al.,E1,"Fake 4G base station (srsRAN, USRP B210) against an Amarisoft Callbox NSA test network; 8 commercial UEs detached, 4 remained on 2G (Wani et al.). Starting from a 4G network, all tested UEs moved to a 2G false base station after a TAU Reject with cause 42 (Karakoc et al.)",Lab test network with test SIM cards,Theoretical
 T02,Wani et al.,E1,Same testbed; all four commercial UEs tested leaked their IMSI,Lab test network with test SIM cards,Theoretical; Observed (false base station)
 T03,Karakoc et al.,E1,"Manipulated UE Additional Security Capabilities leave only null ciphering for the secondary gNB; all lab and public networks failed the NSA test cases (47 tests in the study, with vulnerabilities in 16 UE tests and 11 network tests)",Needs a network and a UE that both skip the checks; shares its source with T01,Theoretical
 T04,Dolente et al.,E1,Open5GS and OAI probed with Burp Suite; the NRF answers without a token check; an NF was registered with dummy parameters in Open5GS,Open-source cores only,Theoretical
