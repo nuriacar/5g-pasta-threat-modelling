@@ -1,0 +1,67 @@
+column,sub_factor,group,dimension,score,owasp_anchor
+skill_level,Skill level,Threat Agent Factors,Likelihood,1,No technical skills
+skill_level,Skill level,Threat Agent Factors,Likelihood,3,Some technical skills
+skill_level,Skill level,Threat Agent Factors,Likelihood,5,Advanced computer user
+skill_level,Skill level,Threat Agent Factors,Likelihood,6,Network and programming skills
+skill_level,Skill level,Threat Agent Factors,Likelihood,9,Security penetration skills
+motive,Motive,Threat Agent Factors,Likelihood,1,Low or no reward
+motive,Motive,Threat Agent Factors,Likelihood,4,Possible reward
+motive,Motive,Threat Agent Factors,Likelihood,9,High reward
+opportunity,Opportunity,Threat Agent Factors,Likelihood,0,Full access or expensive resources required
+opportunity,Opportunity,Threat Agent Factors,Likelihood,4,Special access or resources required
+opportunity,Opportunity,Threat Agent Factors,Likelihood,7,Some access or resources required
+opportunity,Opportunity,Threat Agent Factors,Likelihood,9,No access or resources required
+size,Size,Threat Agent Factors,Likelihood,2,Developers / System administrators
+size,Size,Threat Agent Factors,Likelihood,4,Intranet users
+size,Size,Threat Agent Factors,Likelihood,5,Partners
+size,Size,Threat Agent Factors,Likelihood,6,Authenticated users
+size,Size,Threat Agent Factors,Likelihood,9,Anonymous Internet users
+ease_of_discovery,Ease of discovery,Vulnerability Factors,Likelihood,1,Practically impossible
+ease_of_discovery,Ease of discovery,Vulnerability Factors,Likelihood,3,Difficult
+ease_of_discovery,Ease of discovery,Vulnerability Factors,Likelihood,7,Easy
+ease_of_discovery,Ease of discovery,Vulnerability Factors,Likelihood,9,Automated tools available
+ease_of_exploit,Ease of exploit,Vulnerability Factors,Likelihood,1,Theoretical
+ease_of_exploit,Ease of exploit,Vulnerability Factors,Likelihood,3,Difficult
+ease_of_exploit,Ease of exploit,Vulnerability Factors,Likelihood,5,Easy
+ease_of_exploit,Ease of exploit,Vulnerability Factors,Likelihood,9,Automated tools available
+awareness,Awareness,Vulnerability Factors,Likelihood,1,Unknown
+awareness,Awareness,Vulnerability Factors,Likelihood,4,Hidden
+awareness,Awareness,Vulnerability Factors,Likelihood,6,Obvious
+awareness,Awareness,Vulnerability Factors,Likelihood,9,Public knowledge
+intrusion_detection,Intrusion detection,Vulnerability Factors,Likelihood,1,Active detection in application
+intrusion_detection,Intrusion detection,Vulnerability Factors,Likelihood,3,Logged and reviewed
+intrusion_detection,Intrusion detection,Vulnerability Factors,Likelihood,8,Logged without review
+intrusion_detection,Intrusion detection,Vulnerability Factors,Likelihood,9,Not logged
+loss_confidentiality,Loss of confidentiality,Technical Impact,Impact,2,Minimal non-sensitive data disclosed
+loss_confidentiality,Loss of confidentiality,Technical Impact,Impact,6,Minimal critical data disclosed
+loss_confidentiality,Loss of confidentiality,Technical Impact,Impact,6,Extensive non-sensitive data disclosed
+loss_confidentiality,Loss of confidentiality,Technical Impact,Impact,7,Extensive critical data disclosed
+loss_confidentiality,Loss of confidentiality,Technical Impact,Impact,9,All data disclosed
+loss_integrity,Loss of integrity,Technical Impact,Impact,1,Minimal slightly corrupt data
+loss_integrity,Loss of integrity,Technical Impact,Impact,3,Minimal seriously corrupt data
+loss_integrity,Loss of integrity,Technical Impact,Impact,5,Extensive slightly corrupt data
+loss_integrity,Loss of integrity,Technical Impact,Impact,7,Extensive seriously corrupt data
+loss_integrity,Loss of integrity,Technical Impact,Impact,9,All data totally corrupt
+loss_availability,Loss of availability,Technical Impact,Impact,1,Minimal secondary services interrupted
+loss_availability,Loss of availability,Technical Impact,Impact,5,Minimal primary services interrupted
+loss_availability,Loss of availability,Technical Impact,Impact,5,Extensive secondary services interrupted
+loss_availability,Loss of availability,Technical Impact,Impact,7,Extensive primary services interrupted
+loss_availability,Loss of availability,Technical Impact,Impact,9,All services completely lost
+loss_accountability,Loss of accountability,Technical Impact,Impact,1,Fully traceable
+loss_accountability,Loss of accountability,Technical Impact,Impact,7,Possibly traceable
+loss_accountability,Loss of accountability,Technical Impact,Impact,9,Completely anonymous
+financial_damage,Financial damage,Business Impact,Impact,1,Less than the cost to fix the vulnerability
+financial_damage,Financial damage,Business Impact,Impact,3,Minor effect on annual profit
+financial_damage,Financial damage,Business Impact,Impact,7,Significant effect on annual profit
+financial_damage,Financial damage,Business Impact,Impact,9,Bankruptcy
+reputation_damage,Reputation damage,Business Impact,Impact,1,Minimal damage
+reputation_damage,Reputation damage,Business Impact,Impact,4,Loss of major accounts
+reputation_damage,Reputation damage,Business Impact,Impact,5,Loss of goodwill
+reputation_damage,Reputation damage,Business Impact,Impact,9,Brand damage
+non_compliance,Non-compliance,Business Impact,Impact,2,Minor violation
+non_compliance,Non-compliance,Business Impact,Impact,5,Clear violation
+non_compliance,Non-compliance,Business Impact,Impact,7,High profile violation
+privacy_violation,Privacy violation,Business Impact,Impact,3,One individual
+privacy_violation,Privacy violation,Business Impact,Impact,5,Hundreds of people
+privacy_violation,Privacy violation,Business Impact,Impact,7,Thousands of people
+privacy_violation,Privacy violation,Business Impact,Impact,9,Millions of people

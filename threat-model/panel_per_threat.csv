@@ -1,0 +1,16 @@
+threat,name,mode,likelihood_mean,likelihood_ci_low,likelihood_ci_high,impact_mean,impact_ci_low,impact_ci_high,panel_class,stability,leave_one_out_changes
+T01,Downgrade Attack,NSA,6.594,5.188,7.406,3.562,2.562,4.625,High,0.618,0
+T02,IMSI Catcher,NSA,7.125,5.594,8.031,4.438,4.000,4.875,High,0.953,0
+T03,EPS-AKA + 5G Radio Mismatch,NSA,6.281,5.281,7.000,4.625,3.594,6.219,High,0.773,0
+T04,Unauthorised NF Registration,SA,5.938,5.438,6.375,5.031,3.594,6.562,Medium,0.539,1
+T05,API Abuse (HTTP/2 SBI),SA,5.812,5.500,6.125,4.469,3.750,5.188,Medium,0.812,0
+T06,Signalling Storm,SA,5.688,5.219,6.031,4.062,3.188,5.375,Medium,0.940,0
+T07,Rogue Edge Node,SA,5.406,5.062,5.750,6.312,6.062,6.594,High,1.000,0
+T08,Third-party App Compromise,SA,6.188,5.312,7.062,4.719,4.312,5.031,High,0.662,1
+T09,Edge Data Exposure,SA,6.531,6.438,6.625,5.312,4.250,6.375,High,0.936,0
+T10,Cross-slice DoS,SA,5.344,4.656,6.000,3.969,3.500,4.594,Medium,0.969,0
+T11,Resource Hijacking,SA,5.156,4.688,5.625,3.812,2.812,5.688,Medium,0.679,1
+T12,Slice Policy Bypass,SA,5.750,5.625,5.906,4.000,3.438,4.688,Medium,0.996,0
+T13,SUCI Replay Attack,SA,6.562,5.500,7.312,3.031,1.625,4.656,High,0.405,2
+T14,SUPI De-anonymisation,NSA→SA,7.031,6.312,7.594,3.969,3.625,4.312,High,1.000,0
+T15,Authentication Sync Failure,SA,6.000,5.688,6.312,3.344,2.625,4.438,High,0.371,3

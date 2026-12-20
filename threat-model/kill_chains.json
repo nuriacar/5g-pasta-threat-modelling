@@ -1,0 +1,89 @@
+{
+  "note": "One illustrative chain per deployment mode. Stages whose catalogue_threat is null are supporting techniques, not scored threats. Evidence levels E1-E4 are defined in the paper.",
+  "chains": {
+    "NSA": [
+      {
+        "stage": 1,
+        "fight_tactic": "Resource Development",
+        "fight_technique_id": "FGT1583.501",
+        "fight_technique": "Acquire Infrastructure: False Base Station Or Access Point",
+        "catalogue_threat": null,
+        "evidence": "Relay and false base stations built from SDR hardware and open-source stacks: Rupprecht et al., Karakoc et al. (E1)"
+      },
+      {
+        "stage": 2,
+        "fight_tactic": "Discovery",
+        "fight_technique_id": "FGT5019.004",
+        "fight_technique": "Subscriber Profile Identifier Discovery: Intercept Unencrypted SUPI",
+        "catalogue_threat": "T02",
+        "evidence": "IMSI leaked by all four commercial UEs tested: Wani et al. (E1)"
+      },
+      {
+        "stage": 3,
+        "fight_tactic": "Defense Evasion",
+        "fight_technique_id": "FGT1562.501",
+        "fight_technique": "Impair Defenses: Bid Down UE",
+        "catalogue_threat": "T01",
+        "evidence": "TAU Reject downgrade: Wani et al.; seven phones in a lab setup, Karakoc et al. (E1). Optional stage"
+      },
+      {
+        "stage": 4,
+        "fight_tactic": "Collection",
+        "fight_technique_id": "FGT1557.501",
+        "fight_technique": "Adversary-in-the-Middle: Radio Interface",
+        "catalogue_threat": "T03",
+        "evidence": "Null-ciphering bid-down in NSA as a case study: Karakoc et al. (E1); website fingerprinting in a lab LTE network: Rupprecht et al. (E1). No decryption of ciphertext"
+      },
+      {
+        "stage": 5,
+        "fight_tactic": "Impact",
+        "fight_technique_id": "FGT1565.002",
+        "fight_technique": "Data Manipulation: Transmitted Data Manipulation",
+        "catalogue_threat": null,
+        "evidence": "DNS redirection through a malicious relay towards a commercial network, phone in a shielding box: Rupprecht et al. (E1)"
+      }
+    ],
+    "SA": [
+      {
+        "stage": 1,
+        "fight_tactic": "Discovery",
+        "fight_technique_id": "FGT5003",
+        "fight_technique": "Network Function Service Discovery",
+        "catalogue_threat": null,
+        "evidence": "No token check at the NRF in Open5GS and OAI: Dolente et al. (E1); token optional per TS 33.501 §13.3.1.3"
+      },
+      {
+        "stage": 2,
+        "fight_tactic": "Execution",
+        "fight_technique_id": "FGT5007",
+        "fight_technique": "Registration Of Malicious Network Functions",
+        "catalogue_threat": "T04",
+        "evidence": "NFs registered with dummy parameters in Open5GS: Dolente et al. (E1)"
+      },
+      {
+        "stage": 3,
+        "fight_tactic": "Lateral Movement",
+        "fight_technique_id": "FGT5043",
+        "fight_technique": "Unauthorized Access To Core Network Function Via Token Abuse",
+        "catalogue_threat": null,
+        "evidence": "Specification-level observation on token requests: De Alwis et al. (E4). No published execution found"
+      },
+      {
+        "stage": 4,
+        "fight_tactic": "Defense Evasion",
+        "fight_technique_id": "FGT5027",
+        "fight_technique": "Spoof Network Slice Identifier",
+        "catalogue_threat": "T12",
+        "evidence": "Type-I slicing attack run against the VET5G core to evaluate a detector: Pacherkar and Yan (E3)"
+      },
+      {
+        "stage": 5,
+        "fight_tactic": "Collection",
+        "fight_technique_id": "FGT5020",
+        "fight_technique": "Retrieve UE Subscription Data",
+        "catalogue_threat": null,
+        "evidence": "No published execution found; FiGHT status Theoretical"
+      }
+    ]
+  }
+}
