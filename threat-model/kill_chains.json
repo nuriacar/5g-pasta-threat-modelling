@@ -65,8 +65,8 @@
         "fight_tactic": "Lateral Movement",
         "fight_technique_id": "FGT5043",
         "fight_technique": "Unauthorized Access To Core Network Function Via Token Abuse",
-        "catalogue_threat": null,
-        "evidence": "Specification-level observation on token requests: De Alwis et al. (E4). No published execution found"
+        "catalogue_threat": "T05 (token form)",
+        "evidence": "Specification-level observation on token requests: De Alwis et al. (E4). No published execution found; the executed evidence of T05 concerns its other forms"
       },
       {
         "stage": 4,

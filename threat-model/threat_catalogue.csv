@@ -3,7 +3,7 @@ T01,Downgrade Attack,Auth,NSA,FGT1562.501,T1689,analogical,6.875,6.375,CRITICAL
 T02,IMSI Catcher,Auth,NSA,"FGT5019.004, FGT1583.501",T1589,analogical,7.250,6.000,CRITICAL
 T03,EPS-AKA + 5G Radio Mismatch,Auth,NSA,FGT1557.501,T1557,direct,5.250,4.625,MEDIUM
 T04,Unauthorised NF Registration,Core/SBA,SA,FGT5007,T1136,analogical,5.125,7.500,HIGH
-T05,API Abuse (HTTP/2 SBI),Core/SBA,SA,FGT1190,T1190,direct,5.500,6.500,HIGH
+T05,API Abuse (HTTP/2 SBI),Core/SBA,SA,"FGT1498.501, FGT5043","T1498, T1190","direct, analogical",5.500,6.500,HIGH
 T06,Signalling Storm,Core/SBA,SA,FGT1498.501,T1498,direct,6.375,4.125,HIGH
 T07,Rogue Edge Node,Edge/MEC,SA,FGT5013,T1610,analogical,5.000,7.375,HIGH
 T08,Third-party App Compromise,Edge/MEC,SA,FGT1195.002,T1195.002,direct,5.625,5.000,MEDIUM
@@ -12,5 +12,5 @@ T10,Cross-slice DoS,Slicing,SA,FGT1498.502,T1498,direct,5.000,3.750,MEDIUM
 T11,Resource Hijacking,Slicing,SA,FGT1599.502,T1496,analogical,5.000,4.500,MEDIUM
 T12,Slice Policy Bypass,Slicing,SA,"FGT5027, FGT5043.001",T1548,analogical,4.625,8.125,HIGH
 T13,SUCI Replay Attack,Auth,SA,"FGT5019, FGT5012.006",T1589,analogical,5.125,4.375,MEDIUM
-T14,SUPI De-anonymisation,Auth,NSA->SA,"FGT5019, FGT5012.006",T1589,analogical,4.750,6.500,HIGH
+T14,Subscriber Identity Linkability,Auth,NSA->SA,"FGT5019, FGT5012.006",T1589,analogical,4.750,6.500,HIGH
 T15,Authentication Sync Failure,Auth,SA,FGT1499.503,T1499,direct,5.750,4.875,MEDIUM

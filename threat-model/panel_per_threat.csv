@@ -12,5 +12,5 @@ T10,Cross-slice DoS,SA,5.344,4.656,6.000,3.969,3.500,4.594,Medium,0.969,0
 T11,Resource Hijacking,SA,5.156,4.688,5.625,3.812,2.812,5.688,Medium,0.679,1
 T12,Slice Policy Bypass,SA,5.750,5.625,5.906,4.000,3.438,4.688,Medium,0.996,0
 T13,SUCI Replay Attack,SA,6.562,5.500,7.312,3.031,1.625,4.656,High,0.405,2
-T14,SUPI De-anonymisation,NSA→SA,7.031,6.312,7.594,3.969,3.625,4.312,High,1.000,0
+T14,Subscriber Identity Linkability,NSA→SA,7.031,6.312,7.594,3.969,3.625,4.312,High,1.000,0
 T15,Authentication Sync Failure,SA,6.000,5.688,6.312,3.344,2.625,4.438,High,0.371,3
