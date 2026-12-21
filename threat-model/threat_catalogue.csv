@@ -7,7 +7,7 @@ T05,API Abuse (HTTP/2 SBI),Core/SBA,SA,FGT1190,T1190,direct,5.500,6.500,HIGH
 T06,Signalling Storm,Core/SBA,SA,FGT1498.501,T1498,direct,6.375,4.125,HIGH
 T07,Rogue Edge Node,Edge/MEC,SA,FGT5013,T1610,analogical,5.000,7.375,HIGH
 T08,Third-party App Compromise,Edge/MEC,SA,FGT1195.002,T1195.002,direct,5.625,5.000,MEDIUM
-T09,Edge Data Exposure,Edge/MEC,SA,"FGT1040, FGT1609.501","T1040, T1005",analogical,5.750,5.875,MEDIUM
+T09,Edge Data Exposure,Edge/MEC,SA,"FGT1040, FGT1609.501","T1040, T1005","direct, analogical",5.750,5.875,MEDIUM
 T10,Cross-slice DoS,Slicing,SA,FGT1498.502,T1498,direct,5.000,3.750,MEDIUM
 T11,Resource Hijacking,Slicing,SA,FGT1599.502,T1496,analogical,5.000,4.500,MEDIUM
 T12,Slice Policy Bypass,Slicing,SA,"FGT5027, FGT5043.001",T1548,analogical,4.625,8.125,HIGH

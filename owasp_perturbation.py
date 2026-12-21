@@ -73,8 +73,8 @@ RAW_COLS = TAF_COLS + VF_COLS + TI_COLS + BI_COLS
 
 # Mode groups follow the paper's counting convention: the NSA group holds
 # the three NSA-mode threats, the SA group holds the eleven SA-mode
-# threats plus the cross-mode threat V-T14.
-NSA = ("V-T01", "V-T02", "V-T03")
+# threats plus the cross-mode threat T14.
+NSA = ("T01", "T02", "T03")
 SA = tuple(t for t in VULN_IDS if t not in NSA)
 SEED = 20261009
 
