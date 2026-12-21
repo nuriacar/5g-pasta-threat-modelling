@@ -2,6 +2,8 @@ cff-version: 1.2.0
 message: "If you use this artifact, please cite the accompanying paper."
 title: "5G PASTA threat modelling: threat catalogue, OWASP scores and analysis code"
 type: dataset
+version: "1.0.0"
+date-released: "2026-12-21"
 authors:
   - family-names: Acar
     given-names: Nuri
@@ -9,3 +11,24 @@ authors:
     given-names: "Barış"
 repository-code: "https://github.com/nuriacar/5g-pasta-threat-modelling"
 license: MIT
+keywords:
+  - 5G
+  - PASTA
+  - threat modelling
+  - OWASP Risk Rating
+  - MITRE FiGHT
+  - MITRE ATT&CK
+  - NSA
+  - SA
+preferred-citation:
+  type: article
+  title: "Non-Standalone versus Standalone 5G: A Deployment-Aware, Evidence-Graded PASTA Threat Model with FiGHT- and ATT&CK-Mapped Kill Chains"
+  authors:
+    - family-names: Acar
+      given-names: Nuri
+    - family-names: "Çeliktaş"
+      given-names: "Barış"
+  journal: "Computers & Security"
+  publisher:
+    name: Elsevier
+  notes: "Under revision; DOI to be added upon acceptance."

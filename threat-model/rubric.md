@@ -1,8 +1,9 @@
 # Scoring Rubric
 
 This is the rubric for the 15 threats x 16 OWASP sub-factors (240 scores) of
-the paper "PASTA-Based 5G Network Threat Modelling: ATT&CK-Mapped Kill Chains
-for NSA and SA Deployments".
+the paper "Non-Standalone versus Standalone 5G: A Deployment-Aware,
+Evidence-Graded PASTA Threat Model with FiGHT- and ATT&CK-Mapped Kill
+Chains".
 
 The anchors are those of the OWASP Risk Rating Methodology
 (owasp.org/www-community/OWASP_Risk_Rating_Methodology), given with OWASP's

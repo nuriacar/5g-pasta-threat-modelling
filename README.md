@@ -1,9 +1,10 @@
 # 5G PASTA Threat Modelling: Analysis Artifact
 
-Machine-readable data and analysis code for the paper "PASTA-Based 5G
-Network Threat Modelling: ATT&CK-Mapped Kill Chains for NSA and SA
-Deployments": the threat catalogue, the OWASP sub-factor scoring with its
-sensitivity analysis, and the independent re-scoring by four practitioners.
+Machine-readable data and analysis code for the paper "Non-Standalone
+versus Standalone 5G: A Deployment-Aware, Evidence-Graded PASTA Threat
+Model with FiGHT- and ATT&CK-Mapped Kill Chains": the threat catalogue,
+the OWASP sub-factor scoring with its sensitivity analysis, and the
+independent re-scoring by four practitioners.
 
 ## Threat catalogue, scoring and independent re-scoring
 
