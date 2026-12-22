@@ -50,6 +50,11 @@ OWASP methodology prescribes technical impact alone when no business
 information is available; under that rule no threat is CRITICAL. The second
 script shows which classes depend on this choice.
 
+## Archived version
+
+Version 1.0.0 is archived on Zenodo:
+[10.5281/zenodo.25531777](https://doi.org/10.5281/zenodo.25531777).
+
 ## Requirements
 
 Python 3.8+ with the standard library only. No third-party dependencies.
